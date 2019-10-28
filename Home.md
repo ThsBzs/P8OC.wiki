@@ -1,8 +1,8 @@
 # To-do List App - Documentation Technique
-![front](Audit/img_audit/front.png)
+![front](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/front.PNG)
 
 ## Sommaire
-1. Description du projet
-2. Documentation technique et fonctionnelle
-3. Audit et comparatif avec une application concurrente
-4. Conclusion
+1. ### Description du projet
+2. ### technique et fonctionnelle
+3. ### Audit et comparatif avec une application concurrente
+4. ### Conclusion
