@@ -18,3 +18,39 @@ Dans le cas de Todo-List, les fichiers sont organisés ainsi :
    * `store.js` gère le stockage des données dans le cache du navigateur, afin que `model` puisse "travailler"
    * `template.js` est un modèle-type d'élément à afficher par `view`. Il gère par ailleurs les saisies douteuses  (équivalent d'htmlspecialchars)
    * `view.js` réagit aux interactions de l'utilisateur sur le DOM en affichant, déplaçant, masquant les éléments concernés.
+
+
+***
+
+## Fonctionnement de l'application
+
+Lors du lancement, les scripts sont appelés par ordre d'utilisation : 
+`helpers`, `store`, `model`, `template`, `view`, `controller`, et enfin `app`.
+
+Cet ordre permet de préparer et sécuriser le stockage des données (`helpers`, `store`, `model`), puis de gérer la partie visible par l'utilisateur (`template`, `view`, `controller`) avant d'enfin renvoyer le tout de manière visible avec `app`.
+
+A l'ouverture, l'application affiche une liste vide, mais quelques explications : 
+
+![front](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/front.PNG)
+
+L'interaction avec l'utilisateur est immédiatement possible. 
+
+Lors du clic dans la barre affichant "What needs to be done ?", l'application attend une saisie. Lorsqu'elle est effectuée (via la touche entrée ou dès le changement de scope dans la page), la nouvelle tâche est mise en forme et affichée sous la barre de saisie. 
+
+Pour valider une tâche, il suffit de cliquer sur la gauche de celle-ci. Elle est ensuite barrée et grisée. Pour la supprimer, le survol affiche sur la droite une croix cliquable. Enfin, pour la modification, un double-clic sur la tâche concernée suffit.
+
+***
+
+## Élément corrigés lors de la reprise du projet
+
+Trois éléments posaient problème et ont été modifiés : 
+  - Une faute de frappe (`adddItem`) dans le fichier `controller.js` empêchait l'ajout d'une nouvelle tâche
+  - Un `console.log()` dans le même `controller.js`affichait lors de la suppression d'un élément l'ID de celui-ci. Cet affichage a été retiré.
+  - Enfin, dans le fichier `store.js`, une correction a été apportée lors de la création de l'ID d'un nouvel élément. En effet, la méthode de création d'ID (choix aléatoire d'un nombre) laissait la possibilité d'attribuer un ID identique à deux tâches distinctes. L'ID est à présent calculé avec un timestamp, ce qui permet de s'assurer de ne jamais rencontrer deux ID identiques.
+
+***
+
+## Tests unitaires
+
+Les tests ont été complétés pour vérifier le bon fonctionnement de l'application. Ils sont accessibles dans le fichier `ControllerSpecs.js`, leurs résultats sont consultables via `SpecRunner.html`.
+
