@@ -45,6 +45,10 @@ Pour valider une tâche, il suffit de cliquer sur la gauche de celle-ci. Elle es
 
 ## Fonctionnement technique
 
+De manière générale, les interactions de l'utilisateur avec l'application sont gérées par deux éléments principaux : 
+ - `View.render()` contrôle l'affichage en fonction d'un certain nombre d'éléments passés en paramètres (filtre, Todo supprimé...)
+ - `Controller.js` comporte plusieurs méthodes faisant appel à `View.render()`, associé à certaines fonctions issues du `model` : `Controller.addItem()`, `Controller.removeItem()`, `Controller.editItem()`...
+
 ### A l'ouverture de l'application
 Une fois les scripts chargés, `app.js` instancie un `Todo`. Celui-ci appelle `storage.js` qui va créer en local (dans le cache du navigateur) une base de données nommée `todos-vanillajs`. La BDD est ensuite utilisée par `model.js`.
 
