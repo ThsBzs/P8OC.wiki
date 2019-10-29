@@ -1,5 +1,5 @@
 # Navigation:
 1. ### [Description du projet](https://github.com/ThsBzs/P8OC/wiki/Description-du-projet)
 2. ### [Présentation technique et fonctionnelle](https://github.com/ThsBzs/P8OC/wiki/Présentation-technique-et-fonctionnelle)
-3. ### Audit de performances et comparatif avec une application concurrente
+3. ### [Audit de performances et comparatif avec une application concurrente](https://github.com/ThsBzs/P8OC/wiki/Audit-de-performances-et-comparatif-avec-une-application-concurrente)
 4. ### Conclusion
