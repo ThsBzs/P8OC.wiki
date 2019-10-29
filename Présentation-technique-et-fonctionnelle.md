@@ -3,6 +3,8 @@
 L'application est basée sur 3 langages frontend : HTML, CSS et JavaScript (qui représente la majeure partie du code).
 En termes d'architecture, le système utilisé est le modèle MVC (Modèle, Vue, Contrôleur), qui permet de travailler sur des fichiers de taille réduite, travaillant de concert, avec une maintenance plus aisée de l'application. 
 
+Par ailleurs, l'ensemble des scripts JS est programmé en orienté Objet, ce qui permet une lecture plus aisée du code.
+
 Le modèle MVC fonctionne comme suit:
  - Un fichier Modèle gère les éléments de données de l'application.
  - Un fichier Vue prend en charge la partie affichage, le DOM et les éléments d'animation le cas échéant.
@@ -22,7 +24,7 @@ Dans le cas de Todo-List, les fichiers sont organisés ainsi :
 
 ***
 
-## Fonctionnement de l'application
+## Fonctionnement général
 
 Lors du lancement, les scripts sont appelés par ordre d'utilisation : 
 `helpers`, `store`, `model`, `template`, `view`, `controller`, et enfin `app`.
@@ -35,9 +37,27 @@ A l'ouverture, l'application affiche une liste vide, mais quelques explications 
 
 L'interaction avec l'utilisateur est immédiatement possible. 
 
-Lors du clic dans la barre affichant "What needs to be done ?", l'application attend une saisie. Lorsqu'elle est effectuée (via la touche entrée ou dès le changement de scope dans la page), la nouvelle tâche est mise en forme et affichée sous la barre de saisie. 
+Lors du clic dans la barre affichant "What needs to be done ?", l'application attend une saisie. Lorsqu'elle est effectuée (via la touche entrée ou dès le changement de focus dans la page), la nouvelle tâche est mise en forme et affichée sous la barre de saisie. 
 
 Pour valider une tâche, il suffit de cliquer sur la gauche de celle-ci. Elle est ensuite barrée et grisée. Pour la supprimer, le survol affiche sur la droite une croix cliquable. Enfin, pour la modification, un double-clic sur la tâche concernée suffit.
+
+***
+
+## Fonctionnement technique
+
+### A l'ouverture de l'application
+Une fois les scripts chargés, `app.js` instancie un `Todo`. Celui-ci appelle `storage?js` qui va créer en local (dans le cache du navigateur) une base de données nommée `todos-vanillajs`. La BDD est ensuite utilisée par `model.js`.
+
+Le modèle de Todo (tâche) est ensuite généré par `template.js`, pour être utilisé par `view.js` si nécessaire.
+
+### Lors de la création d'un nouveau Todo
+`controller.js` appelle, via la méthode `addItem()`, `model.js` pour enregistrer dans `storage` (initialisé par `store.js`) le nouveau Todo. Puis, `view.js` vide la barre de saisie et affiche le nouveau Todo, en utilisant le modèle fourni par `template.js`.
+
+### Gestion des filtres
+Todo-List permet à l'utilisateur de filtrer l'affichage des Todos en fonction d'un filtre `completed` (boolean). Lorsque celui-ci est modifié, une classe CSS est ajoutée au Todo concerné.
+
+Il est possible de gérer l'affichage des Todos : tous, en cours, complétés. Cette fonction est gérée par `controller.js` via `showAll()`, `showActive()` et `showCompleted()`. Ces trois fonctions font ensuite appel à `model.js` et `view.js` pour renvoyer et afficher seulement les Todos répondant au filtre choisi. Par défaut, le filtre (appelé `route` dans le `controller`) est `all` (tous).
+
 
 ***
 
