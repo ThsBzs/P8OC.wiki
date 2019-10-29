@@ -50,8 +50,14 @@ Une fois les scripts chargés, `app.js` instancie un `Todo`. Celui-ci appelle `s
 
 Le modèle de Todo (tâche) est ensuite généré par `template.js`, pour être utilisé par `view.js` si nécessaire.
 
-### Lors de la création d'un nouveau Todo
+### Création d'un nouveau Todo
 `controller.js` appelle, via la méthode `addItem()`, `model.js` pour enregistrer dans `storage` (initialisé par `store.js`) le nouveau Todo. Puis, `view.js` vide la barre de saisie et affiche le nouveau Todo, en utilisant le modèle fourni par `template.js`.
+
+### Suppression d'un Todo
+`model.js` va effacer de `storage` l'élément dont l'ID correspond à celui sur lequel l'utilisateur a cliqué. ensuite, `view.js` recharge l'affichage pour supprimer le Todo. 
+
+### Modification d'un Todo
+Il est possible de modifier une tâche par un simple clic sur celle-ci.
 
 ### Gestion des filtres
 Todo-List permet à l'utilisateur de filtrer l'affichage des Todos en fonction d'un filtre `completed` (boolean). Lorsque celui-ci est modifié, une classe CSS est ajoutée au Todo concerné.
