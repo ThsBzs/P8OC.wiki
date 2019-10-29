@@ -10,9 +10,9 @@ Le modèle MVC fonctionne comme suit:
 
 Dans le cas de Todo-List, les fichiers sont organisés ainsi :  
  - `index.html` (page de base, appels de scripts et du CSS)
- - Pour la partie MVC (en JavaScript) : 
-   * `app.js`
-   * `controller.js`
+ - Pour la partie JavaScript : 
+   * `app.js` est le fichier général faisant appel à tous les autres
+   * `controller.js` gère la liaison 
    * `helpers.js`
    * `model.js`
    * `store.js`
