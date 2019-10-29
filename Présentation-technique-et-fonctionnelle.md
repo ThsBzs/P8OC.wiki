@@ -57,7 +57,7 @@ Le modèle de Todo (tâche) est ensuite généré par `template.js`, pour être 
 `model.js` va effacer de `storage` l'élément dont l'ID correspond à celui sur lequel l'utilisateur a cliqué. ensuite, `view.js` recharge l'affichage pour supprimer le Todo. 
 
 ### Modification d'un Todo
-Il est possible de modifier une tâche par un simple clic sur celle-ci.
+Il est possible de modifier une tâche par un simple double-clic sur celle-ci. Dans ce cas, `controller` appelle `model.read()` pour récupérer l'ID du Todo concerné. Celui-ci est ensuite remplacé par une barre de saisie via `view.render()`, et la modification est possible. Lorsqu'elle est terminée, l'item est enregistré et l'affichage rechargé.
 
 ### Gestion des filtres
 Todo-List permet à l'utilisateur de filtrer l'affichage des Todos en fonction d'un filtre `completed` (boolean). Lorsque celui-ci est modifié, une classe CSS est ajoutée au Todo concerné.
@@ -72,7 +72,7 @@ Il est possible de gérer l'affichage des Todos : tous, en cours, complétés. C
 Trois éléments posaient problème et ont été modifiés : 
   - Une faute de frappe (`adddItem`) dans le fichier `controller.js` empêchait l'ajout d'une nouvelle tâche
   - Un `console.log()` dans le même `controller.js`affichait lors de la suppression d'un élément l'ID de celui-ci. Cet affichage a été retiré.
-  - Enfin, dans le fichier `store.js`, une correction a été apportée lors de la création de l'ID d'un nouvel élément. En effet, la méthode de création d'ID (choix aléatoire d'un nombre) laissait la possibilité d'attribuer un ID identique à deux tâches distinctes. L'ID est à présent calculé avec un timestamp, ce qui permet de s'assurer de ne jamais rencontrer deux ID identiques.
+  - Enfin, dans le fichier `store.js`, une correction a été apportée lors de la création de l'ID d'un nouvel élément. En effet, la méthode de création d'ID (choix aléatoire d'un nombre) laissait la possibilité d'attribuer un ID identique à deux tâches distinctes. L'ID est à présent calculé avec un timestamp (`Date.now()`), ce qui permet de s'assurer de ne jamais rencontrer deux ID identiques.
 
 ***
 
