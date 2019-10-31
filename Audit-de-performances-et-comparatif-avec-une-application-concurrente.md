@@ -2,8 +2,13 @@
 
 Afin de mesurer les performances de notre application (temps de chargement des scripts, temps d'attente avant de pouvoir interagir avec la page...), nous utilisons le service Lighthouse de Google. Celui-ci renvoie un rapport incluant les temps de chargement des scripts, des images, le niveau d'accessibilité, la qualité du référencement, les bonnes pratiques respectées ou non, ainsi qu'une note générale concernant la possibilité de maintenir facilement l'application à jour sur la durée.
 
+Des pistes d'améliorations sont présentées dans le chapitre Analyse des métriques.
+
+L'intégralité du rapport d'audit est accessible [ici](https://googlechrome.github.io/lighthouse/viewer/)
+
+***
+
 ### Résultats généraux
- P8OC/
 
 ![Lighthouse](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_todoApp/generalDoc.PNG )
 
@@ -12,6 +17,17 @@ On constate d'emblée que notre application est très bien notée au niveau de l
 Concernant la performance générale, les faibles temps de chargement des scripts ainsi que l'absence d'appels à des services tiers permet de conserver une vitesse de rendu très élevée.
 
 Pour la partie bonnes pratiques, le principal problème est lié à l'utilisation de requêtes HTTP non sécurisées. Cela rend notre application vulnérable au piratage durant l'utilisation.
+
+Le référencement pourrait être amélioré avec l'ajout de balises `<meta name="viewport">` pour définir une taille d'affichage de départ.
+
+La mesure Progressive Web App correspond à une synthèse des précédentes, et propose quelques recommandations pour l'amélioration continue de l'application. 
+
+***
+
+### Analyse des métriques
+
+Les métriques présentent une mesure, en milisecondes, des temps de chargement de l'application. Un rapport est ensuite généré, qui permet d'analyser précisément les éléments dont le chargement pèse le plus lourd sur l'utilisation générale.
+
 
 
 
