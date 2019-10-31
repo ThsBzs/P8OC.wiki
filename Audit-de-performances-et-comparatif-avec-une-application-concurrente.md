@@ -5,7 +5,7 @@ Afin de mesurer les performances de notre application (temps de chargement des s
 ### Résultats généraux
  P8OC/
 
-![Lighthouse](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img todoApp/generalDoc.PNG )
+![Lighthouse](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_todoApp/generalDoc.PNG )
 
 On constate d'emblée que notre application est très bien notée au niveau de la performance, beaucoup moins pour l'accessibilité. Ceci est dû aux couleurs utilisées, qui sont très peu contrastées, rendant la lecture compliquée pour les personnes souffrant de problèmes de vue. Par ailleurs, les éléments `<input>` ne disposent pas de placeholders, les ajouter permettrait aux logiciels de type screenreader de parcourir plus efficacement la page.
 
