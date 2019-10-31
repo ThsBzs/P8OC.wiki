@@ -3,7 +3,7 @@
 L'application est basée sur 3 langages frontend : HTML, CSS et JavaScript (qui représente la majeure partie du code).
 En termes d'architecture, le système utilisé est le modèle MVC (Modèle, Vue, Contrôleur), qui permet de travailler sur des fichiers de taille réduite, travaillant de concert, avec une maintenance plus aisée de l'application. 
 
-Par ailleurs, l'ensemble des scripts JS est programmé en orienté Objet, ce qui permet une lecture plus aisée du code.
+Par ailleurs, l'ensemble des scripts JS est programmé en orienté Objet.
 
 Le modèle MVC fonctionne comme suit:
  - Un fichier Modèle gère les éléments de données de l'application.
