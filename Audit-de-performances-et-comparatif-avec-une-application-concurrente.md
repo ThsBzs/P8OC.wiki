@@ -4,7 +4,7 @@ Afin de mesurer les performances de notre application (temps de chargement des s
 
 Des pistes d'améliorations sont présentées dans le chapitre Analyse des métriques.
 
-L'intégralité du rapport d'audit est accessible [ici](https://googlechrome.github.io/lighthouse/viewer/)
+L'intégralité du rapport d'audit est joint au présent repo (dossier Audit).
 
 ***
 
@@ -26,7 +26,12 @@ La mesure Progressive Web App correspond à une synthèse des précédentes, et 
 
 ### Analyse des métriques
 
-Les métriques présentent une mesure, en milisecondes, des temps de chargement de l'application. Un rapport est ensuite généré, qui permet d'analyser précisément les éléments dont le chargement pèse le plus lourd sur l'utilisation générale.
+Les métriques présentent une mesure, en millisecondes, des temps de chargement de l'application. Un rapport est ensuite généré, qui permet d'analyser précisément les éléments dont le chargement pèse le plus lourd sur l'utilisation générale.
+
+![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_todoApp/globalApp.PNG )
+
+
+
 
 
 
