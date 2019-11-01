@@ -22,6 +22,8 @@ Le référencement pourrait être amélioré avec l'ajout de balises `<meta name
 
 La mesure Progressive Web App correspond à une synthèse des précédentes, et propose quelques recommandations pour l'amélioration continue de l'application. 
 
+Un point important à noter est la bonne qualité du rendu sur mobile. 
+
 ***
 
 ### Analyse des métriques
@@ -32,13 +34,17 @@ Les métriques présentent une mesure, en millisecondes, des temps de chargement
 
 On le voit, le chargement global est très rapide. Idle correspond au temps nécessaire avant que la page ne soit totalement utilisable par le visiteur, c'est ici la partie la plus longue en raison des quelques éléments d'affichage pris en compte lors du rendu de la page par le script `View.js`. Pour le reste, comme évoqué précédemment, l'absence d'appel à des services tiers permet d'éviter de trop nombreux chargements ainsi qu'une attente de réponse desdits services potentiellement source d'erreur. 
 
-Voici le rendu détaillé des métriques :
-
+Voici le rendu détaillé des métriques (une version agrandie est jointe au présent repo) : 
 
 ![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/globalMetric.PNG )
 
+### Pistes d'amélioration techniques 
 
-
+Après analyse de l'audit Lighthouse, certains éléments techniques permettraient de gagner encore quelques millisecondes de chargement, afin d'améliorer l'expérience utilisateur :
+ - les images actuelles sont livrées au format `.SVG`. Utiliser un format plus adapté au web (WebP, JPEG XR ou JPEG 2000) serait plus judicieux. On peut par ailleurs envisager, si d'autres images sont ajoutées, l'utilisation de spritesheets. 
+ - les scripts sont chargés dans leur version de travail. La minification permettrait de les alléger, ce qui constituerait un autre gain de temps. 
+ - concernant le code lui-même, si l'architecture MVC et la POO sont parfaitement adaptées au projet, l'utilisation d'ES5 rend la lisibilité parfois compliquée, avec la multiplication des `Object.prototype.method()`.Basculer sur ES6 serait certes long mais permettrait une maintenance simplifiée et une clarté accrue du code.
+ - les couleurs seraient à retravailler pour améliorer l'UX (expérience utilisateur) des personnes atteintes de troubles de la vue. 
 
 
 
