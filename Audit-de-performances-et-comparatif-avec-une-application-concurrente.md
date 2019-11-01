@@ -22,7 +22,6 @@ Le référencement pourrait être amélioré avec l'ajout de balises `<meta name
 
 La mesure Progressive Web App correspond à une synthèse des précédentes, et propose quelques recommandations pour l'amélioration continue de l'application. 
 
-
 ***
 
 ### Analyse des métriques
@@ -37,6 +36,8 @@ Voici le rendu détaillé des métriques (une version agrandie est jointe au pr�
 
 ![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/globalMetric.PNG )
 
+***
+
 ### Pistes d'amélioration techniques 
 
 Après analyse de l'audit Lighthouse, certains éléments techniques permettraient de gagner encore quelques millisecondes de chargement, afin d'améliorer l'expérience utilisateur :
@@ -44,6 +45,8 @@ Après analyse de l'audit Lighthouse, certains éléments techniques permettraie
  - les scripts sont chargés dans leur version de travail. La minification permettrait de les alléger, ce qui constituerait un autre gain de temps. 
  - concernant le code lui-même, si l'architecture MVC et la POO sont parfaitement adaptées au projet, l'utilisation d'ES5 rend la lisibilité parfois compliquée, avec la multiplication des `Object.prototype.method()`.Basculer sur ES6 serait certes long mais permettrait une maintenance simplifiée et une clarté accrue du code.
  - les couleurs seraient à retravailler pour améliorer l'UX (expérience utilisateur) des personnes atteintes de troubles de la vue. 
+
+***
 
 ### Pistes d'amélioration suite à l'audit d'une application concurrente : TodoList Me
 
@@ -55,8 +58,3 @@ Notre application n'est pas la seule sur le marché. Afin de proposer un produit
  - possibilité de connexion : actuellement, si le navigateur est fermé ou le cache vidé, l'utilisateur perd sa liste. Un système de connexion serait un plus, mais cela nécessite un travail en backend avec la création d'une BDD hébergée.
  - création de plusieurs listes, navigation entre celles-ci
  - explications un peu plus nombreuses concernant l'utilisation, interface globalement moins austère
-
-
-
-
- 
