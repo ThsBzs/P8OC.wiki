@@ -18,11 +18,10 @@ Concernant la performance générale, les faibles temps de chargement des script
 
 Pour la partie bonnes pratiques, le principal problème est lié à l'utilisation de requêtes HTTP non sécurisées. Cela rend notre application vulnérable au piratage durant l'utilisation.
 
-Le référencement pourrait être amélioré avec l'ajout de balises `<meta name="viewport">` pour définir une taille d'affichage de départ.
+Le référencement pourrait être amélioré avec l'ajout de balises `<meta name="viewport">` pour définir une taille d'affichage de départ, et ainsi mieux ressortir sur mobiles. Malgré ce point négatif, l'affichage sur petits écrans et l'adaptabilité du rendu sont tout à fait convenables, de même que l'utilisation.
 
 La mesure Progressive Web App correspond à une synthèse des précédentes, et propose quelques recommandations pour l'amélioration continue de l'application. 
 
-Un point important à noter est la bonne qualité du rendu sur mobile. 
 
 ***
 
@@ -45,6 +44,17 @@ Après analyse de l'audit Lighthouse, certains éléments techniques permettraie
  - les scripts sont chargés dans leur version de travail. La minification permettrait de les alléger, ce qui constituerait un autre gain de temps. 
  - concernant le code lui-même, si l'architecture MVC et la POO sont parfaitement adaptées au projet, l'utilisation d'ES5 rend la lisibilité parfois compliquée, avec la multiplication des `Object.prototype.method()`.Basculer sur ES6 serait certes long mais permettrait une maintenance simplifiée et une clarté accrue du code.
  - les couleurs seraient à retravailler pour améliorer l'UX (expérience utilisateur) des personnes atteintes de troubles de la vue. 
+
+### Pistes d'amélioration suite à l'audit d'une application concurrente : TodoList Me
+
+Notre application n'est pas la seule sur le marché. Afin de proposer un produit le plus abouti possible, nous avons donc étudié de près, avec les mêmes méthodes que nous appliquons à notre rendu, un service concurrent. L'audit de ce dernier est en pièce jointe de ce rapport, nous étudierons simplement ici les éléments retenus qui pourraient venir implémenter notre application.
+
+ - utilisation du drag-&-drop pour classer les todos
+ - possibilité pour l'utilisateur d'exporter sa todolist dans un format imprimable
+ - services tiers d'analyse et de suivi **(attention, à utiliser avec modération, fort risque d'accroissement important des temps de chargement)**
+ - possibilité de connexion : actuellement, si le navigateur est fermé ou le cache vidé, l'utilisateur perd sa liste. Un système de connexion serait un plus, mais cela nécessite un travail en backend avec la création d'une BDD hébergée.
+ - création de plusieurs listes, navigation entre celles-ci
+ - explications un peu plus nombreuses concernant l'utilisation, interface globalement moins austère
 
 
 
