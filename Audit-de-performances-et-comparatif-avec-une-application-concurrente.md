@@ -30,6 +30,8 @@ Les métriques présentent une mesure, en millisecondes, des temps de chargement
 
 ![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_todoApp/globalApp.PNG )
 
+On le voit, le chargement global est très rapide. Idle correspond au temps nécessaire avant que la page ne soit totalement utilisable par le visiteur. 
+
 
 
 
