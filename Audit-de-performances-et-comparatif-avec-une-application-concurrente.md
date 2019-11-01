@@ -10,7 +10,7 @@ L'intégralité du rapport d'audit est joint au présent repo (dossier Audit).
 
 ### Résultats généraux
 
-![Lighthouse](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/camembertMetric.PNG )
+![Lighthouse](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_TodoApp/generalDoc.PNG )
 
 On constate d'emblée que notre application est très bien notée au niveau de la performance, beaucoup moins pour l'accessibilité. Ceci est dû aux couleurs utilisées, qui sont très peu contrastées, rendant la lecture compliquée pour les personnes souffrant de problèmes de vue. Par ailleurs, les éléments `<input>` ne disposent pas de placeholders, les ajouter permettrait aux logiciels de type screenreader de parcourir plus efficacement la page.
 
@@ -28,7 +28,7 @@ La mesure Progressive Web App correspond à une synthèse des précédentes, et 
 
 Les métriques présentent une mesure, en millisecondes, des temps de chargement de l'application. Un rapport est ensuite généré, qui permet d'analyser précisément les éléments dont le chargement pèse le plus lourd sur l'utilisation générale.
 
-![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_todoApp/globalApp.PNG )
+![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/camembertMetric.PNG )
 
 On le voit, le chargement global est très rapide. Idle correspond au temps nécessaire avant que la page ne soit totalement utilisable par le visiteur. 
 
