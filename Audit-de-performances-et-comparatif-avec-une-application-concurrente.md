@@ -28,7 +28,7 @@ La mesure Progressive Web App correspond à une synthèse des précédentes, et 
 
 Les métriques présentent une mesure, en millisecondes, des temps de chargement de l'application. Un rapport est ensuite généré, qui permet d'analyser précisément les éléments dont le chargement pèse le plus lourd sur l'utilisation générale.
 
-![Métrique camembert](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/camembertMetric.PNG )
+![Métrique camembert](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_todoApp/globalApp.PNG )
 
 On le voit, le chargement global est très rapide. Idle correspond au temps nécessaire avant que la page ne soit totalement utilisable par le visiteur, c'est ici la partie la plus longue en raison des quelques éléments d'affichage pris en compte lors du rendu de la page par le script `View.js`. Pour le reste, comme évoqué précédemment, l'absence d'appel à des services tiers permet d'éviter de trop nombreux chargements ainsi qu'une attente de réponse desdits services potentiellement source d'erreur. 
 
