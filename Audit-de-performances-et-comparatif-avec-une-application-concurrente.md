@@ -12,7 +12,7 @@ L'intégralité du rapport d'audit est joint au présent repo (dossier Audit).
 
 ![Lighthouse](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_todoApp/generalDoc.PNG )
 
-On constate d'emblée que notre application est très bien notée au niveau de la performance, beaucoup moins pour l'accessibilité. Ceci est dû aux couleurs utilisées, qui sont très peu contrastées, rendant la lecture compliquée pour les personnes souffrant de problèmes de vue. Par ailleurs, les éléments `<input>` ne disposent pas de placeholders, les ajouter permettrait aux logiciels de type screenreader de parcourir plus efficacement la page.
+On constate d'emblée que notre application est très bien notée au niveau de la performance, moins pour l'accessibilité. Ceci est dû aux éléments `<input>` qui ne disposent pas de placeholders, les ajouter permettrait aux logiciels de type screenreader de parcourir plus efficacement la page, la rendant plus accessible aux personnes souffant de troubles de la vue.
 
 Concernant la performance générale, les faibles temps de chargement des scripts ainsi que l'absence d'appels à des services tiers permet de conserver une vitesse de rendu très élevée.
 
@@ -34,7 +34,7 @@ On le voit, le chargement global est très rapide. Idle correspond au temps néc
 
 Voici le rendu détaillé des métriques (une version agrandie est jointe au présent repo) : 
 
-![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/globalMetric.PNG )
+![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_TodoApp/generalApp.PNG )
 
 ***
 
