@@ -29,6 +29,8 @@ Dans le cas de Todo-List, les fichiers sont organisés comme suit :
 Lors du lancement, les scripts sont appelés par ordre d'utilisation : 
 `helpers`, `store`, `model`, `template`, `view`, `controller`, et enfin `app`.
 
+![scripts](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/scripts.PNG)
+
 Cet ordre permet de préparer et sécuriser le stockage des données (`helpers`, `store`, `model`), puis de gérer la partie visible par l'utilisateur (`template`, `view`, `controller`) avant d'enfin renvoyer le tout de manière visible avec `app`.
 
 A l'ouverture, l'application affiche une liste vide, mais quelques explications : 
