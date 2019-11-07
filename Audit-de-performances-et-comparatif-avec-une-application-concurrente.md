@@ -14,11 +14,11 @@ L'intégralité du rapport d'audit est joint au présent repo (dossier Audit).
 
 On constate d'emblée que notre application est très bien notée au niveau de la performance, moins pour l'accessibilité. Ceci est dû aux éléments `<input>` qui ne disposent pas de placeholders, les ajouter permettrait aux logiciels de type screenreader de parcourir plus efficacement la page, la rendant plus accessible aux personnes souffant de troubles de la vue.
 
-Concernant la performance générale, les faibles temps de chargement des scripts ainsi que l'absence d'appels à des services tiers permet de conserver une vitesse de rendu très élevée.
+Concernant la performance générale, les faibles temps de chargement des scripts ainsi que l'absence d'appels à des services tiers permettent de conserver une vitesse de rendu très élevée.
 
 Pour la partie bonnes pratiques, le principal problème est lié à l'utilisation de requêtes HTTP non sécurisées. Cela rend notre application vulnérable au piratage durant l'utilisation.
 
-Le référencement pourrait être amélioré avec l'ajout de balises `<meta name="viewport">` pour définir une taille d'affichage de départ, et ainsi mieux ressortir sur mobiles. Malgré ce point négatif, l'affichage sur petits écrans et l'adaptabilité du rendu sont tout à fait convenables, de même que l'utilisation.
+Le référencement pourrait être amélioré avec l'ajout de balises `<meta name="viewport">` pour définir une taille d'affichage de départ, et ainsi mieux ressortir dans les résultats de recherches sur mobiles. Malgré ce point négatif, l'affichage sur petits écrans et l'adaptabilité du rendu sont tout à fait convenables, de même que l'utilisation.
 
 La mesure Progressive Web App correspond à une synthèse des précédentes, et propose quelques recommandations pour l'amélioration continue de l'application. 
 
@@ -34,7 +34,11 @@ On le voit, le chargement global est très rapide. Idle correspond au temps néc
 
 Voici le rendu détaillé des métriques (une version agrandie est jointe au présent repo) : 
 
+Global:
+
 ![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_TodoApp/generalApp.PNG )
+
+
 
 ***
 
