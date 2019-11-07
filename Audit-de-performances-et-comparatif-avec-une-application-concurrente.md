@@ -36,7 +36,7 @@ Voici le rendu détaillé des métriques (une version agrandie est jointe au pr�
 
 Global:
 
-![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_TodoApp/generalApp.PNG )
+![Métrique global](https://github.com/ThsBzs/P8OC/blob/master/Audit/img_audit/img_todoApp/generalApp.PNG )
 
 
 
