@@ -52,7 +52,7 @@ De manière générale, les interactions de l'utilisateur avec l'application son
  - `Controller.js` comporte plusieurs méthodes faisant appel à `View.render()`, associé à certaines fonctions issues du `model` : `Controller.addItem()`, `Controller.removeItem()`, `Controller.editItem()`...
 
 ### A l'ouverture de l'application
-Une fois les scripts chargés, `app.js` instancie un `Todo`. Celui-ci appelle `storage.js` qui va créer en local (dans le cache du navigateur) une base de données nommée `todos-vanillajs`. La BDD est ensuite utilisée par `model.js`.
+Une fois les scripts chargés, `app.js` instancie un `Todo`. Celui-ci appelle `store.js` qui va créer en local (dans le cache du navigateur) une base de données nommée `todos-vanillajs`. La BDD est ensuite utilisée par `model.js`.
 
 Le modèle de Todo (tâche) est ensuite généré par `template.js`, pour être utilisé par `view.js` si nécessaire.
 
